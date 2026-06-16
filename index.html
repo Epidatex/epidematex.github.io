@@ -1,40 +1,271 @@
+<!DOCTYPE html>
 <html lang="es">
+
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EPIDATEX</title>
+
+<title>EPIDATEX | Noticias en Salud y Análisis de Datos</title>
 
 <style>
-body{
-font-family:Arial, sans-serif;
-background:#f4f6f8;
+
+*{
 margin:0;
 padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+background:#f2f4f7;
 }
 
 header{
-background:#005b96;
+
+background:#004b87;
 color:white;
-padding:50px;
-text-align:center;
+padding:20px 60px;
+
 }
 
-section{
-padding:40px;
-max-width:1000px;
+.logo{
+
+font-size:38px;
+font-weight:bold;
+
+}
+
+.logo span{
+
+color:#4dd0e1;
+
+}
+
+.subtitulo{
+
+font-size:18px;
+margin-top:5px;
+
+}
+
+nav{
+
+background:#02365f;
+
+padding:15px;
+
+display:flex;
+
+justify-content:center;
+
+gap:40px;
+
+}
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+font-weight:bold;
+
+}
+
+nav a:hover{
+
+color:#4dd0e1;
+
+}
+
+.container{
+
+width:95%;
+
 margin:auto;
+
+margin-top:25px;
+
+display:grid;
+
+grid-template-columns:2fr 1fr;
+
+gap:20px;
+
 }
 
-h2{
-color:#005b96;
+.principal{
+
+background:white;
+
+border-radius:10px;
+
+overflow:hidden;
+
+box-shadow:0px 0px 10px rgba(0,0,0,.1);
+
+}
+
+.principal img{
+
+width:100%;
+
+height:500px;
+
+object-fit:cover;
+
+}
+
+.principal h2{
+
+padding:20px;
+
+font-size:35px;
+
+color:#004b87;
+
+}
+
+.principal p{
+
+padding:0px 20px 20px 20px;
+
+font-size:18px;
+
+line-height:1.7;
+
+}
+
+.lateral{
+
+display:flex;
+
+flex-direction:column;
+
+gap:20px;
+
+}
+
+.card{
+
+background:white;
+
+border-radius:10px;
+
+overflow:hidden;
+
+box-shadow:0px 0px 10px rgba(0,0,0,.1);
+
+}
+
+.card img{
+
+width:100%;
+
+height:180px;
+
+object-fit:cover;
+
+}
+
+.card h3{
+
+padding:15px;
+
+color:#004b87;
+
+}
+
+.card p{
+
+padding:0px 15px 20px;
+
+}
+
+.noticias{
+
+width:95%;
+
+margin:auto;
+
+margin-top:40px;
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:25px;
+
+}
+
+.news{
+
+background:white;
+
+border-radius:10px;
+
+overflow:hidden;
+
+box-shadow:0px 0px 10px rgba(0,0,0,.1);
+
+}
+
+.news img{
+
+width:100%;
+
+height:220px;
+
+object-fit:cover;
+
+}
+
+.news h3{
+
+padding:15px;
+
+color:#004b87;
+
+}
+
+.news p{
+
+padding:0 15px 20px;
+
 }
 
 footer{
-background:#222;
+
+background:#02365f;
+
 color:white;
+
 text-align:center;
-padding:20px;
+
+padding:40px;
+
+margin-top:50px;
+
 }
+
+@media(max-width:900px){
+
+.container{
+
+grid-template-columns:1fr;
+
+}
+
+.noticias{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
 </style>
 
 </head>
@@ -42,37 +273,245 @@ padding:20px;
 <body>
 
 <header>
-<h1>EPIDATEX</h1>
-<h3>Consultoría en Salud y Análisis de Datos</h3>
-<p>Transformando datos en decisiones basadas en evidencia.</p>
+
+<div class="logo">
+
+EPIDA<span>TEX</span>
+
+</div>
+
+<div class="subtitulo">
+
+Portal de Epidemiología, Salud Pública y Ciencia de Datos
+
+</div>
+
 </header>
 
-<section>
+<nav>
 
-<h2>¿Quiénes somos?</h2>
+<a href="#">Inicio</a>
+
+<a href="#">Noticias</a>
+
+<a href="#">Investigación</a>
+
+<a href="#">Indicadores</a>
+
+<a href="#">Análisis</a>
+
+<a href="#">Cursos</a>
+
+<a href="#">Contacto</a>
+
+</nav>
+
+<div class="container">
+
+<div class="principal">
+
+<img src="https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200" alt="">
+
+<h2>
+
+La inteligencia de datos transforma la salud pública
+
+</h2>
 
 <p>
-EPIDATEX es una consultora especializada en epidemiología, salud pública y análisis de datos, ofreciendo soluciones innovadoras para apoyar la toma de decisiones mediante evidencia científica e inteligencia de datos.
+
+EPIDATEX integra epidemiología, bioestadística e inteligencia artificial para apoyar la toma de decisiones mediante análisis de datos, vigilancia epidemiológica e investigación aplicada.
+
 </p>
 
-<h2>Servicios</h2>
+</div>
 
-<ul>
-<li>Análisis epidemiológico</li>
-<li>Bioestadística</li>
-<li>Power BI y Dashboards</li>
-<li>Investigación científica</li>
-<li>Evaluación de programas de salud</li>
-<li>Capacitación en análisis de datos</li>
-</ul>
+<div class="lateral">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=800">
+
+<h3>
+
+Vigilancia epidemiológica
+
+</h3>
+
+<p>
+
+Monitoreo y análisis de eventos en salud pública.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800">
+
+<h3>
+
+Dashboards en Power BI
+
+</h3>
+
+<p>
+
+Visualización inteligente para apoyar decisiones estratégicas.
+
+</p>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?w=800">
+
+<h3>
+
+Investigación científica
+
+</h3>
+
+<p>
+
+Análisis estadístico y publicación de evidencia.
+
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+<section class="noticias">
+
+<div class="news">
+
+<img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?w=800">
+
+<h3>
+
+Salud Digital
+
+</h3>
+
+<p>
+
+Tecnologías emergentes para fortalecer los sistemas de salud.
+
+</p>
+
+</div>
+
+<div class="news">
+
+<img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=800">
+
+<h3>
+
+Bioestadística
+
+</h3>
+
+<p>
+
+Modelos predictivos y análisis de grandes volúmenes de datos.
+
+</p>
+
+</div>
+
+<div class="news">
+
+<img src="https://images.unsplash.com/photo-1579154204601-01588f351e67?w=800">
+
+<h3>
+
+Inteligencia Artificial
+
+</h3>
+
+<p>
+
+Aplicaciones de IA en vigilancia y gestión sanitaria.
+
+</p>
+
+</div>
+
+<div class="news">
+
+<img src="https://images.unsplash.com/photo-1576671081837-49000212a370?w=800">
+
+<h3>
+
+Salud Pública
+
+</h3>
+
+<p>
+
+Indicadores para la formulación de políticas basadas en evidencia.
+
+</p>
+
+</div>
+
+<div class="news">
+
+<img src="https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=800">
+
+<h3>
+
+Capacitación
+
+</h3>
+
+<p>
+
+Cursos en epidemiología, R, Python y Power BI.
+
+</p>
+
+</div>
+
+<div class="news">
+
+<img src="https://images.unsplash.com/photo-1505751172876-fa1923c5c528?w=800">
+
+<h3>
+
+Consultoría
+
+</h3>
+
+<p>
+
+Servicios especializados para instituciones y organizaciones.
+
+</p>
+
+</div>
 
 </section>
 
 <footer>
 
-© 2025 EPIDATEX
+<h2>EPIDATEX</h2>
+
+<br>
+
+Consultoría en Epidemiología • Salud Pública • Ciencia de Datos
+
+<br><br>
+
+© 2025 Todos los derechos reservados
 
 </footer>
 
 </body>
+
 </html>
